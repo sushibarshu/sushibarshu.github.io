@@ -283,9 +283,9 @@ padding-right: 30%;
   font-size: 10px;
 }
 
-/* Drink menu link: same size as the fine print around it, underlined so it reads as a link */
+/* Drinks link: same colour as the Dinner heading, underlined so it reads as a link */
 .drink-menu-link {
-  font-size: inherit;
+  color: inherit;
   text-decoration: underline;
 }
 
